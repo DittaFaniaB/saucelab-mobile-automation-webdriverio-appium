@@ -1,0 +1,8 @@
+node_modules/
+
+# BDD & Allure
+/allure-results/
+/allure-report/
+
+wdio.conf.ts
+Appium-Inspector-2026.11.6-win-x64.exe
